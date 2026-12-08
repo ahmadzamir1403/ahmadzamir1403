@@ -8,12 +8,9 @@
 
 Aspiring **data analyst** · **software engineer** · **full-stack developer**
 
-[![GitHub](https://img.shields.io/badge/GitHub-ahmadzamir1403-e63946?style=flat&logo=github)](http
-   s://github.com/ahmadzamir1403)
-   [![LinkedIn](https://img.shields.io/badge/LinkedIn-ahmad--zamir--823105232-0a66c2?style=flat&logo=
-   linkedin)](https://www.linkedin.com/in/ahmad-zamir-823105232)
-   [![Website](https://img.shields.io/badge/Website-ahmadzamir.vercel.app-000000?style=flat&logo=verc
-   el&logoColor=white)](https://ahmadzamir.vercel.app)
+[![GitHub](https://img.shields.io/badge/GitHub-ahmadzamir1403-e63946?style=flat&logo=github)](https://github.com/ahmadzamir1403)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ahmad--zamir--823105232-0a66c2?style=flat&logo=linkedin)](https://www.linkedin.com/in/ahmad-zamir-823105232)
+[![Website](https://img.shields.io/badge/Website-ahmadzamir.vercel.app-000000?style=flat&logo=vercel&logoColor=white)](https://ahmadzamir.vercel.app)
 
 ---
 
